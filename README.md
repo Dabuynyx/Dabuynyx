@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/TryHackMe-SOC_Level_1-212C42?style=for-the-badge&logo=tryhackme&logoColor=white">
 </p>
 
-**Cybersecurity Bachelor's Student at Princess Sumaya University for Technology (PSUT)** building practical security tools, forensic frameworks, and hardened software. I focus on **Security Engineering**, **DFIR & Threat Intelligence**, and **defensive full-stack development**.
+**Cybersecurity Bachelor's Student & Security Researcher at Princess Sumaya University for Technology (PSUT)** building practical security tools, forensic frameworks, and hardened software. I focus on **Security Research**, **Security Engineering**, **DFIR & Threat Intelligence**, and **defensive full-stack development**.
 
 ---
 
@@ -38,6 +38,12 @@
 - **Security Engineering & Blue Team:** Log analysis, SIEM detection engineering, RBAC, secure authentication, and defensive web architecture.
 - **DFIR & Threat Intelligence:** Forensic artifact analysis, Git plumbing forensics (`git fsck`, `refs/notes`), IOC correlation, and OSINT pivoting.
 - **Software Development:** Python automation & security tooling, JavaScript desktop/web applications, and clean CLI workflows.
+
+---
+
+## 🏆 Hackathons
+
+- **[Careem Builders '26 — ROYALTY](https://github.com/Dabuynyx/careem-royalty)** *(Amman, Jordan)* — Built a Captain-first loyalty, household benefits, and dual-layer Careem MCP ecosystem (Python + MCP server + unit-economics red-team spec).
 
 ---
 
