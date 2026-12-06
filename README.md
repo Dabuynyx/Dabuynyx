@@ -19,7 +19,6 @@
 | **[QAMRA Fit Life](https://github.com/Dabuynyx/QAMRA)** | PHP / SQL | Hardened web platform featuring multi-tier RBAC (Customer/Admin/Root), PDO prepared statements, row-level DB locks (`FOR UPDATE`), and Argon2/bcrypt auth. |
 | **[SecureLog Analyzer](https://github.com/Dabuynyx/SecureLog)** | Python | Automated server log parser and SIEM-style triage tool detecting brute-force spikes, attack patterns, and IOCs. |
 | **[AI Study Buddy](https://github.com/Dabuynyx/ai-study-buddy)** | JavaScript | Animated AI desktop study companion with focus timer and camera awareness. |
-| **[Smart Clock](https://github.com/Dabuynyx/smart-clock)** | JavaScript | Cross-platform desktop study clock with Pomodoro, timers, and alarms (Windows & macOS). |
 | **[Password Manager](https://github.com/Dabuynyx/Password-Manager)** | Python | Local credential vault built with strong cryptographic protection and safe file handling. |
 
 ---
