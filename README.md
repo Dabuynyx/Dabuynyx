@@ -5,7 +5,6 @@
   <img src="https://img.shields.io/badge/Cybersecurity-PSUT-0077B5?style=for-the-badge&logo=shield&logoColor=white">
   <img src="https://img.shields.io/badge/Security_Engineering-Blue_Team_%26_DFIR-1E90FF?style=for-the-badge">
   <img src="https://img.shields.io/badge/CCT_Trained-EC--Council-00A9E0?style=for-the-badge">
-  <img src="https://img.shields.io/badge/TryHackMe-SOC_Level_1-212C42?style=for-the-badge&logo=tryhackme&logoColor=white">
 </p>
 
 **AI & Prompt Engineer and Cybersecurity Bachelor's Student at Princess Sumaya University for Technology (PSUT)** building LLM/MCP agent ecosystems, AI-powered applications, security tools, and hardened software. I focus on **AI & Prompt Engineering**, **Agentic / MCP Systems**, **Security Engineering & DFIR**, and **full-stack & smart-contract development**.
@@ -74,7 +73,6 @@
 
 - **B.Sc. in Cybersecurity** — Princess Sumaya University for Technology (PSUT)
 - **CCT Trained** — Certified Cybersecurity Technician (EC-Council) ([Notes](https://github.com/Dabuynyx/cct-cybersecurity-notes))
-- **TryHackMe** — Completed **SOC Level 1 Path** (Security Monitoring, Event Analysis, Threat Detection, Network Defense)
 
 ---
 
