@@ -1,13 +1,14 @@
 # Hi, I'm Adnan Al-Hmoud 👋
 
 <p align="left">
+  <img src="https://img.shields.io/badge/AI_%26_Prompt_Engineering-MCP_%26_Agents-7C3AED?style=for-the-badge">
   <img src="https://img.shields.io/badge/Cybersecurity-PSUT-0077B5?style=for-the-badge&logo=shield&logoColor=white">
   <img src="https://img.shields.io/badge/Security_Engineering-Blue_Team_%26_DFIR-1E90FF?style=for-the-badge">
   <img src="https://img.shields.io/badge/CCT_Trained-EC--Council-00A9E0?style=for-the-badge">
   <img src="https://img.shields.io/badge/TryHackMe-SOC_Level_1-212C42?style=for-the-badge&logo=tryhackme&logoColor=white">
 </p>
 
-**Cybersecurity Bachelor's Student & Security Researcher at Princess Sumaya University for Technology (PSUT)** building practical security tools, forensic frameworks, and hardened software. I focus on **Security Research**, **Security Engineering**, **DFIR & Threat Intelligence**, and **defensive full-stack & smart-contract development**.
+**AI & Prompt Engineer and Cybersecurity Bachelor's Student at Princess Sumaya University for Technology (PSUT)** building LLM/MCP agent ecosystems, AI-powered applications, security tools, and hardened software. I focus on **AI & Prompt Engineering**, **Agentic / MCP Systems**, **Security Engineering & DFIR**, and **full-stack & smart-contract development**.
 
 ---
 
@@ -62,6 +63,7 @@
   <img alt="Splunk" src="https://img.shields.io/badge/SIEM_%26_Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white">
 </p>
 
+- **AI & Prompt Engineering:** System-prompt architecture, structured output & evaluation design, multi-agent workflows, and MCP server/tool integration (e.g. dual-layer Careem MCP ecosystem, AI Study Buddy).
 - **Security Engineering & Blue Team:** Log analysis, SIEM detection engineering, RBAC, secure authentication, and defensive web architecture.
 - **DFIR & Threat Intelligence:** Forensic artifact analysis, Git plumbing forensics (`git fsck`, `refs/notes`), IOC correlation, and OSINT pivoting.
 - **Software & Protocol Development:** Python security tooling, JavaScript desktop/web apps, and eUTxO smart contracts (Aiken).
@@ -78,7 +80,7 @@
 
 ## 🎯 Open To
 
-> **Security Engineering** · **SOC / Blue Team Analysis** · **DFIR & Threat Intelligence** · **Hackathons & Technical Collaborations**
+> **AI & Prompt Engineering** · **Agentic / MCP Systems** · **Security Engineering & DFIR** · **Hackathons & Technical Collaborations**
 
 ---
 
