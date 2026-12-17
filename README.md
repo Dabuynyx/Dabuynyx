@@ -7,7 +7,34 @@
   <img src="https://img.shields.io/badge/TryHackMe-SOC_Level_1-212C42?style=for-the-badge&logo=tryhackme&logoColor=white">
 </p>
 
-**Cybersecurity Bachelor's Student & Security Researcher at Princess Sumaya University for Technology (PSUT)** building practical security tools, forensic frameworks, and hardened software. I focus on **Security Research**, **Security Engineering**, **DFIR & Threat Intelligence**, and **defensive full-stack development**.
+**Cybersecurity Bachelor's Student & Security Researcher at Princess Sumaya University for Technology (PSUT)** building practical security tools, forensic frameworks, and hardened software. I focus on **Security Research**, **Security Engineering**, **DFIR & Threat Intelligence**, and **defensive full-stack & smart-contract development**.
+
+---
+
+## 🏆 Hackathons
+
+- **Cardano DevX Hackathon ("Build DeFi on Cardano") — CushionLend Shield** — Built a non-custodial, eUTxO-isolated fixed-term credit protocol with funded default protection using Aiken, MeshJS, and Yaci.
+- **[Careem Builders '26 — ROYALTY](https://github.com/Dabuynyx/careem-royalty)** *(Amman, Jordan)* — Built a Captain-first loyalty, household benefits, and dual-layer Careem MCP ecosystem (Python + MCP server + unit-economics red-team spec).
+
+---
+
+## 🚩 CTF Competitions & Write-Ups
+
+- **Meta CTF** — **5th Place**
+- **CYS-TECH CTF** — **8th Place**
+- **Cryptix CTF (HTU Cyber Club × CYS-TECH)** — **5/5 (100% Clear)** on the OSINT with DFIR track
+
+<details>
+<summary><strong>View Cryptix CTF Write-Ups Collection (5/5 Solved)</strong></summary>
+
+- **[Full Collection Repo](https://github.com/Dabuynyx/Cyrptix-CTF-OSINT-write-up)**
+- **[The Ghost in the Blocks](https://github.com/Dabuynyx/osint-writeup-cytech-the-ghost-in-the-blocks)** — Threat actor footprinting, commit diff digging, scrubbed config recovery
+- **[Bangladesh Bank Cyber Heist](https://github.com/Dabuynyx/osint-writeup-cytech-bangladesh-bank-cyber-heist)** — Lazarus Group SWIFT attack, printer DLL sabotage, DOJ docket verification
+- **[Old Friends](https://github.com/Dabuynyx/osint-writeup-cytech-old-friends)** — Web archive DOM forensics, Base64 JPEG carving, EXIF GPS math
+- **[Behind the Shroud](https://github.com/Dabuynyx/osint-writeup-cytech-behind-the-shroud)** — SpyEye Trojan & Operation Shrouded Horizon CTI analysis
+- **[Ghost in the Release](https://github.com/Dabuynyx/osint-writeup-cytech-ghost-in-the-release)** — Git plumbing (`refs/pull`, `refs/notes`, `git fsck`), OpenSSL PBKDF2/AES-256-CBC, Gist OSINT
+
+</details>
 
 ---
 
@@ -37,13 +64,7 @@
 
 - **Security Engineering & Blue Team:** Log analysis, SIEM detection engineering, RBAC, secure authentication, and defensive web architecture.
 - **DFIR & Threat Intelligence:** Forensic artifact analysis, Git plumbing forensics (`git fsck`, `refs/notes`), IOC correlation, and OSINT pivoting.
-- **Software Development:** Python automation & security tooling, JavaScript desktop/web applications, and clean CLI workflows.
-
----
-
-## 🏆 Hackathons
-
-- **[Careem Builders '26 — ROYALTY](https://github.com/Dabuynyx/careem-royalty)** *(Amman, Jordan)* — Built a Captain-first loyalty, household benefits, and dual-layer Careem MCP ecosystem (Python + MCP server + unit-economics red-team spec).
+- **Software & Protocol Development:** Python security tooling, JavaScript desktop/web apps, and eUTxO smart contracts (Aiken).
 
 ---
 
@@ -61,24 +82,6 @@
 
 ---
 
-## 🚩 CTF Competitions & Write-Ups
-
-I also compete in CTFs specializing in **OSINT with DFIR** (e.g., **5/5 — 100% Clear** on the Cryptix CTF OSINT/DFIR track by HTU Cyber Club × CYS-TECH).
-
-<details>
-<summary><strong>View Cryptix CTF Write-Ups Collection (5/5 Solved)</strong></summary>
-
-- **[Full Collection Repo](https://github.com/Dabuynyx/Cyrptix-CTF-OSINT-write-up)**
-- **[The Ghost in the Blocks](https://github.com/Dabuynyx/osint-writeup-cytech-the-ghost-in-the-blocks)** — Threat actor footprinting, commit diff digging, scrubbed config recovery
-- **[Bangladesh Bank Cyber Heist](https://github.com/Dabuynyx/osint-writeup-cytech-bangladesh-bank-cyber-heist)** — Lazarus Group SWIFT attack, printer DLL sabotage, DOJ docket verification
-- **[Old Friends](https://github.com/Dabuynyx/osint-writeup-cytech-old-friends)** — Web archive DOM forensics, Base64 JPEG carving, EXIF GPS math
-- **[Behind the Shroud](https://github.com/Dabuynyx/osint-writeup-cytech-behind-the-shroud)** — SpyEye Trojan & Operation Shrouded Horizon CTI analysis
-- **[Ghost in the Release](https://github.com/Dabuynyx/osint-writeup-cytech-ghost-in-the-release)** — Git plumbing (`refs/pull`, `refs/notes`, `git fsck`), OpenSSL PBKDF2/AES-256-CBC, Gist OSINT
-
-</details>
-
----
-
 ## 📊 GitHub Stats & Connect
 
 <p align="left">
@@ -88,4 +91,5 @@ I also compete in CTFs specializing in **OSINT with DFIR** (e.g., **5/5 — 100%
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=Dabuynyx&show_icons=true&theme=gruvbox&rank_icon=github" alt="Adnan's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dabuynyx&layout=compact&theme=gruvbox" alt="Top Languages" />
 </p>
