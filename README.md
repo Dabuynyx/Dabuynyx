@@ -13,7 +13,7 @@
 
 ## 🏆 Hackathons
 
-- **Cardano DevX Hackathon ("Build DeFi on Cardano") — CushionLend Shield** — Built a non-custodial, eUTxO-isolated fixed-term credit protocol with funded default protection using Aiken, MeshJS, and Yaci.
+- **[Cardano DevX Hackathon ("Build DeFi on Cardano") — CushionLend Shield](https://github.com/IzzeldeenShalash/cushionlend-shield)** *(Collaboration)* — Built a non-custodial, eUTxO-isolated fixed-term credit protocol with funded default protection using Aiken, MeshJS, and Yaci.
 - **[Careem Builders '26 — ROYALTY](https://github.com/Dabuynyx/careem-royalty)** *(Amman, Jordan)* — Built a Captain-first loyalty, household benefits, and dual-layer Careem MCP ecosystem (Python + MCP server + unit-economics red-team spec).
 
 ---
